@@ -1,0 +1,297 @@
+body{
+    background: linear-gradient(to right,#cfc,#ffa);
+    font-family: 'Montserrat', sans-serif;
+    height: 100vh;
+    margin: 0px;
+}
+
+.container{
+    display: grid;
+    grid-template-areas:
+    "header header"
+    "section main"
+    "aside aside"
+    "footer footer"
+    ;
+    grid-template-columns: 300px 1fr;
+    grid-template-rows:auto 1fr auto;
+    gap: 20px;
+    
+}
+header{
+    grid-area: header;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-left: 20px;
+}
+header .nav-bar ul{
+    display: flex;
+}
+header .nav-bar ul li{
+    list-style: none;
+    margin: 10px;
+}
+header .nav-bar ul li a{
+    text-decoration: none;
+    color: blue;
+}
+header .nav-bar ul li a:hover{
+    text-decoration: underline;
+}
+.menu-icon{
+    display: none;
+}
+.section {
+    grid-area:section;
+    background-color: rgba(255, 255, 255, 0.354);
+    backdrop-filter: blur(20px);
+    opacity: 1.5;
+    border-radius: 20px;
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 15px rgba(0, 0, 0,0.6);
+}
+
+.profil-img img{
+    width: 250px;
+    height: 250px;
+    border: none;
+    border-radius: 50%;
+    margin: 0px 0px 0px 19px;
+    box-shadow: 0 0 15px rgba(0, 0, 0,0.6);
+}
+@keyframes img {
+    from {transform: scale(0.5);opacity: 0;}
+    to {transform: scale(1.03);opacity: 1;}
+}
+.profil-img img{
+    animation: img 2s;
+}
+
+.profil-img h3{
+    text-align: center;
+}
+.profil-img h2{
+    text-align: center;
+    color:aqua;
+    font-weight: bold;
+}
+.section .profil-img p{
+    margin: 10px;
+      line-height: 1.4;
+}
+.menu-principale{
+    grid-area:main;
+    background-color: rgba(39, 120, 120, 0.484);
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+    padding: 20px;
+}
+.menu-principale .projets{
+        border: 2px solid khaki;
+        border-radius: 20px;
+        background-color: rgba(249, 237, 237, 0.395);
+        padding: 20px;
+        margin: 20px;
+        box-shadow: 0 0 15px rgba(0, 0, 0,0.6);
+        text-align: center;
+        font-weight: bold;
+        line-height: 1.4;
+}
+.list-projets{
+    margin: 10px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.list-projets .card{
+    width: 250px;
+    height: 200px;
+    border-radius: 20px;
+    border: none;
+    background-color: white;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0, 0, 0,0.6);
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+.list-projets .card{
+    animation: card 2s infinite;
+}
+@keyframes card {
+    0%,100%{transform: translateY(0px);}
+    50%{transform: translateY(-5px);}
+}
+
+.image{
+    width: 200px;
+    height: 150px;
+}
+aside{
+    grid-area: aside;
+    margin: 20px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contact{
+    width: 200px;
+    background-color: aqua;
+    justify-content: center;
+    text-align: center;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0,0.6);
+}
+.contact h3{
+    font-weight: bold;
+    padding: 5px;
+    background-color: transparent;
+}
+.contact form input{
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0,0.6);
+    border: 0px;
+    background-color: transparent;
+    backdrop-filter: blur(20px);
+    transition: all 0.3s ease;
+}
+.contact form textarea{
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 0 15px rgba(0, 0, 0,0.6);
+    /* width: 100%;          */
+    padding: 10px;
+    height: 50px;       
+    resize: none;        
+    overflow: auto;
+    background-color: aqua;
+}
+.contact form button{
+    margin: 10px;
+    padding: 10px;
+    border: 2px solid aqua;
+    box-shadow: 0 0 15px rgba(0, 0, 0,0.6);
+    transition: all 0.3s ease;
+    border-radius: 10px;
+}
+.contact form button:hover{
+    transform: scale(1.03);
+    background-color: aqua;
+    color: black;
+    font-weight: bold;
+}
+footer{
+    grid-area:footer;
+    background-color: black;
+    text-align: center;
+    padding:0px 5px;
+    color: white;
+    margin: 0px;
+}
+.pied-page{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    margin: 20px;
+    gap: 40px;
+}
+.pied-page h3{
+    text-align: center;
+    color: aqua;
+}
+.mecontacter a{
+    color: mediumblue;
+}
+.copy{
+    border-top: 2px solid #fcfdfc;
+}
+.logo{
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    margin:0px 100px 0px 0px;
+}
+.reseau p{
+    margin-left: 150px;
+}
+
+@media screen and (max-width: 900px) {
+    .container{
+        display: flex;
+        /* justify-content: center; */
+        align-items: center;
+        flex-direction: column;
+        margin: 0px;
+        padding: 0px;
+           display: grid;
+           grid-template-areas:
+           "header"
+           "section"
+           " main"
+           "aside"
+           "footer"
+           ;
+           grid-template-columns:1fr;
+    }
+    .list-projets .card{
+    width: 300px;
+    height: 300px;
+    border-radius: 10px;
+    margin-top: 20px;
+    }
+    header .nav-bar ul{
+         display: none;
+         flex-direction: column;
+         /* gap: 10px; */
+         margin: 30px 0px 30px 0px;
+    }
+    .section {
+       margin: 0px;
+    }
+    .menu-principale{
+        margin: 0px;
+        background-color: transparent;
+        
+    }
+    .aside{
+        margin: 0px;
+    }
+    .footer{
+        margin:0px;
+    }
+     .profil-img{
+        justify-content: center;
+        align-items: center;
+        margin: 20px;
+    }
+    .profil-img img{
+        margin:0px 0px 20px 30px;
+    }  
+    .menu-icon{
+    font-size: 30px;
+    cursor: pointer;
+    display: block;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 13px 10px 0px 0px;
+    }
+    .pied-page{
+    display: block;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    margin: 20px;
+    gap: 40px;
+}
+}
